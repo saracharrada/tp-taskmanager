@@ -54,7 +54,7 @@ jobs:
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
-
+#testtestets
       - name: Build Docker image
         run: docker build --pull -t $DOCKER_IMAGE_NAME .
 
